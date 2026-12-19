@@ -1,5 +1,5 @@
 
-const storageKey = 'calculator-state-030824'; // update before publishing new version
+const storageKey = 'calculator-state-261219'; // update before publishing new version
 
 const awardPoints = {
     get_champions: {
